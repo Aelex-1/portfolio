@@ -1,0 +1,208 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --background: oklch(0.9801 0.0034 67.7835);
+  --foreground: oklch(0.2006 0.0138 34.3909);
+  --card: oklch(1.0000 0 0);
+  --card-foreground: oklch(0.2006 0.0138 34.3909);
+  --popover: oklch(1.0000 0 0);
+  --popover-foreground: oklch(0.2006 0.0138 34.3909);
+  --primary: oklch(0.4732 0.1247 46.2007);
+  --primary-foreground: oklch(1.0000 0 0);
+  --secondary: oklch(0.9728 0.0118 51.3225);
+  --secondary-foreground: oklch(0.4040 0.0799 48.0849);
+  --muted: oklch(0.9508 0.0080 73.7429);
+  --muted-foreground: oklch(0.5525 0.0155 53.1670);
+  --accent: oklch(0.9097 0.0386 60.9712);
+  --accent-foreground: oklch(0.4040 0.0799 48.0849);
+  --destructive: oklch(0.5343 0.1951 26.9711);
+  --destructive-foreground: oklch(1.0000 0 0);
+  --border: oklch(0.8958 0.0130 63.9053);
+  --input: oklch(0.8958 0.0130 63.9053);
+  --ring: oklch(0.4732 0.1247 46.2007);
+  --sidebar: oklch(0.9448 0.0080 73.7424);
+  --sidebar-foreground: oklch(0.2006 0.0138 34.3909);
+  --sidebar-primary: oklch(0.4732 0.1247 46.2007);
+  --sidebar-primary-foreground: oklch(1.0000 0 0);
+  --sidebar-accent: oklch(0.9030 0.0202 69.9780);
+  --sidebar-accent-foreground: oklch(0.4040 0.0799 48.0849);
+  --sidebar-border: oklch(0.8958 0.0130 63.9053);
+  --sidebar-ring: oklch(0.4732 0.1247 46.2007);
+  --font-sans: "IBM Plex Sans", "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-serif: "IBM Plex Serif", "Georgia", ui-serif, serif;
+  --font-mono: "IBM Plex Mono", "Fira Code", ui-monospace, monospace;
+  --radius: 0.5rem;
+  --shadow-x: 0;
+  --shadow-y: 1px;
+  --shadow-blur: 3px;
+  --shadow-spread: 0px;
+  --shadow-opacity: 0.06;
+  --shadow-color: #241005;
+  --shadow-2xs: 0 1px 3px 0px hsl(21.2903 75.6098% 8.0392% / 0.03);
+  --shadow-xs: 0 1px 3px 0px hsl(21.2903 75.6098% 8.0392% / 0.03);
+  --shadow-sm: 0 1px 3px 0px hsl(21.2903 75.6098% 8.0392% / 0.06), 0 1px 2px -1px hsl(21.2903 75.6098% 8.0392% / 0.06);
+  --shadow: 0 1px 3px 0px hsl(21.2903 75.6098% 8.0392% / 0.06), 0 1px 2px -1px hsl(21.2903 75.6098% 8.0392% / 0.06);
+  --shadow-md: 0 1px 3px 0px hsl(21.2903 75.6098% 8.0392% / 0.06), 0 2px 4px -1px hsl(21.2903 75.6098% 8.0392% / 0.06);
+  --shadow-lg: 0 1px 3px 0px hsl(21.2903 75.6098% 8.0392% / 0.06), 0 4px 6px -1px hsl(21.2903 75.6098% 8.0392% / 0.06);
+  --shadow-xl: 0 1px 3px 0px hsl(21.2903 75.6098% 8.0392% / 0.06), 0 8px 10px -1px hsl(21.2903 75.6098% 8.0392% / 0.06);
+  --shadow-2xl: 0 1px 3px 0px hsl(21.2903 75.6098% 8.0392% / 0.15);
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+  --herobg: oklch(0.7929 0.052 64.05);
+
+  --text-sm:   clamp(0.8rem,  1.5vw, 0.875rem);
+  --text-base: clamp(0.9rem,  1.8vw, 1rem);
+  --text-lg:   clamp(1rem,    2vw,   1.125rem);
+  --text-xl:   clamp(1.1rem,  2.5vw, 1.25rem);
+  --text-2xl:  clamp(1.2rem,  3vw,   1.5rem);
+  --text-3xl:  clamp(1.4rem,  4vw,   1.875rem);
+  --text-4xl:  clamp(1.6rem,  5vw,   2.25rem);
+  --text-5xl:  clamp(2rem,    6vw,   3rem);
+}
+
+.dark {
+  --background: oklch(0.1433 0.0059 41.0395);
+  --foreground: oklch(0.8939 0.0129 56.2350);
+  --card: oklch(0.1809 0.0054 39.3496);
+  --card-foreground: oklch(0.8939 0.0129 56.2350);
+  --popover: oklch(0.1624 0.0056 39.3332);
+  --popover-foreground: oklch(0.8939 0.0129 56.2350);
+  --primary: oklch(0.7023 0.0794 64.6432);
+  --primary-foreground: oklch(0.1775 0.0291 63.0999);
+  --secondary: oklch(0.2067 0.0105 39.2828);
+  --secondary-foreground: oklch(0.6868 0.0174 58.5164);
+  --muted: oklch(0.2155 0.0104 39.2895);
+  --muted-foreground: oklch(0.5525 0.0155 53.1670);
+  --accent: oklch(0.2466 0.0259 60.9919);
+  --accent-foreground: oklch(0.7541 0.0853 67.1037);
+  --destructive: oklch(0.6368 0.2078 25.3313);
+  --destructive-foreground: oklch(0.9705 0.0129 17.3797);
+  --border: oklch(0.2540 0.0141 57.5752);
+  --input: oklch(0.2620 0.0152 62.6947);
+  --ring: oklch(0.7023 0.0794 64.6432);
+  --sidebar: oklch(0.1367 0.0046 51.0514);
+  --sidebar-foreground: oklch(0.8513 0.0148 57.5547);
+  --sidebar-primary: oklch(0.7023 0.0794 64.6432);
+  --sidebar-primary-foreground: oklch(0.1775 0.0291 63.0999);
+  --sidebar-accent: oklch(0.2248 0.0194 66.5675);
+  --sidebar-accent-foreground: oklch(0.7541 0.0853 67.1037);
+  --sidebar-border: oklch(0.2320 0.0121 55.7153);
+  --sidebar-ring: oklch(0.7023 0.0794 64.6432);
+  --font-sans: "IBM Plex Sans", "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-serif: "IBM Plex Serif", "Georgia", ui-serif, serif;
+  --font-mono: "IBM Plex Mono", "Fira Code", ui-monospace, monospace;
+  --radius: 0.5rem;
+  --shadow-x: 0;
+  --shadow-y: 1px;
+  --shadow-blur: 4px;
+  --shadow-spread: 0px;
+  --shadow-opacity: 0.4;
+  --shadow-color: #010000;
+  --shadow-2xs: 0 1px 4px 0px hsl(0 100.0000% 0.1961% / 0.20);
+  --shadow-xs: 0 1px 4px 0px hsl(0 100.0000% 0.1961% / 0.20);
+  --shadow-sm: 0 1px 4px 0px hsl(0 100.0000% 0.1961% / 0.40), 0 1px 2px -1px hsl(0 100.0000% 0.1961% / 0.40);
+  --shadow: 0 1px 4px 0px hsl(0 100.0000% 0.1961% / 0.40), 0 1px 2px -1px hsl(0 100.0000% 0.1961% / 0.40);
+  --shadow-md: 0 1px 4px 0px hsl(0 100.0000% 0.1961% / 0.40), 0 2px 4px -1px hsl(0 100.0000% 0.1961% / 0.40);
+  --shadow-lg: 0 1px 4px 0px hsl(0 100.0000% 0.1961% / 0.40), 0 4px 6px -1px hsl(0 100.0000% 0.1961% / 0.40);
+  --shadow-xl: 0 1px 4px 0px hsl(0 100.0000% 0.1961% / 0.40), 0 8px 10px -1px hsl(0 100.0000% 0.1961% / 0.40);
+  --shadow-2xl: 0 1px 4px 0px hsl(0 100.0000% 0.1961% / 1.00);
+  --herobg: oklch(41.715% 0.07245 59.783);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-herobg: var(--herobg);
+
+  --text-sm:   var(--text-sm);
+  --text-base: var(--text-base);
+  --text-lg:   var(--text-lg);
+  --text-xl:   var(--text-xl);
+  --text-2xl:  var(--text-2xl);
+  --text-3xl:  var(--text-3xl);
+  --text-4xl:  var(--text-4xl);
+  --text-5xl:  var(--text-5xl);
+
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+  --font-serif: var(--font-serif);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  --shadow-2xs: var(--shadow-2xs);
+  --shadow-xs: var(--shadow-xs);
+  --shadow-sm: var(--shadow-sm);
+  --shadow: var(--shadow);
+  --shadow-md: var(--shadow-md);
+  --shadow-lg: var(--shadow-lg);
+  --shadow-xl: var(--shadow-xl);
+  --shadow-2xl: var(--shadow-2xl);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html{
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer components {
+  .glass{
+    background-color: color-mix(in oklab, var(--background) 50%, transparent);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--border);
+  }
+}
+
+@layer utilities {
+  .animate-slide-down {
+    animation: slide-down 0.5s ease-out;
+  }
+
+  @keyframes slide-down {
+    from {
+      opacity: 0;
+      transform: translateY(-8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+}
