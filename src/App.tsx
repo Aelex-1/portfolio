@@ -1,4 +1,3 @@
-import { useEffect, useState } from 'react'
 import './App.css'
 import { Navbar } from './layouts/Navbar'
 import { Hero } from './sections/Hero'
@@ -9,7 +8,6 @@ import { Credentials } from './sections/Credentials'
 import { Contact } from './sections/Contact'
 import { Footer } from './layouts/Footer'
 import { BackToTop } from './components/BackToTop'
-import { Guide } from './Guide'
 
 
 function App() {
