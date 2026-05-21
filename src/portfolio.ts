@@ -58,16 +58,25 @@ export const projects: ProjectType[] = [
     {
         name: 'Arthurs Fried Chicken Website',
         desc: 'A static multi-page website for Arthurs Fried Chicken.',
-        image: '/projects/afc-web.png',
+        image: '/projects/afc-web.webp',
         type: 'Client Project',
         stack: ['HTML', 'CSS', 'JavaScript'],
         github: 'https://github.com/Aelex-1/AFC-website',
         link: 'https://afc-website-bice.vercel.app/'
     },
     {
+        name: 'Crypto Tracker',
+        desc: 'A cryptocurrency tracking web application that allows users to monitor real-time prices, view historical data, and calculate prices. Built with React for the frontend and integrated with the CoinGecko API for live market data.',
+        image: '/projects/crypto.webp',
+        type: 'Client Project',
+        stack: ['React', 'CoinGecko API'],
+        github: 'https://github.com/Aelex-1/crypto-tracker',
+        link: 'https://crypto-tracker-blush-one.vercel.app/'
+    },
+    {
         name: 'Disaster Quest',
         desc: 'A hand-sign based game where players use hand gestures to combat various disasters. Built with TensorFlow.js and MediaPipe Hands for real-time gesture recognition, and PyGame for the user interface.',
-        image: '/projects/dq.jpg',
+        image: '/projects/dq.webp',
         type: 'Client Project',
         stack: ['Python', 'TensorFlow.js', 'MediaPipe Hands', 'PyGame', 'OpenCV'],
         github: 'https://github.com/Aelex-1/Disaster-Quest',
