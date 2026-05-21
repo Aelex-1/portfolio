@@ -5,9 +5,9 @@ import DisplayLottie from "../components/DisplayLottie";
 import heroAnimation from '../../public/hero.json';
 
 const socialLinks = [
-    { icon: <SiGmail size={20} />, href: '', label: 'Email' },
-    { icon: <FaLinkedinIn size={20} />, href: '', label: 'LinkedIn' },
-    { icon: <SiGithub size={20} />, href: '', label: 'GitHub' },
+    { icon: <SiGmail size={20} />, href: 'mailto:aelex.aquino@gmail.com', label: 'Email' },
+    { icon: <FaLinkedinIn size={20} />, href: 'https://www.linkedin.com/in/aelex-aquino/', label: 'LinkedIn' },
+    { icon: <SiGithub size={20} />, href: 'https://github.com/Aelex-1', label: 'GitHub' },
 ]
 
 export const Hero = () => {
@@ -40,6 +40,8 @@ export const Hero = () => {
                                 key={label}
                                 href={href || undefined}
                                 aria-label={label}
+                                target='_blank'
+                                rel="noopener noreferrer"
                                 className='w-10 h-10 flex items-center justify-center bg-secondary rounded-full border border-border text-muted-foreground hover:text-foreground hover:bg-muted transition-colors'
                             >
                                 {icon}
